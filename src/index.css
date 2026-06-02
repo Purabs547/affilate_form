@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron-50: #FFF9F2;
+  --color-saffron-100: #FFEAD4;
+  --color-saffron-200: #FFD1A4;
+  --color-saffron-300: #FFAF6B;
+  --color-saffron-400: #FF8F33;
+  --color-saffron-500: #FF6B00;
+  --color-saffron-600: #E05300;
+  --color-saffron-700: #B33D00;
+  --color-saffron-800: #8C2C00;
+  --color-saffron-900: #661D00;
+
+  --color-maroon-50: #FDF2F2;
+  --color-maroon-100: #FDE8E8;
+  --color-maroon-200: #FBD5D5;
+  --color-maroon-300: #F8B4B4;
+  --color-maroon-400: #F38B8B;
+  --color-maroon-500: #E02424;
+  --color-maroon-600: #C81E1E;
+  --color-maroon-700: #800000;
+  --color-maroon-800: #660000;
+  --color-maroon-900: #4D0000;
+
+  --color-gold-50: #FDFBF7;
+  --color-gold-100: #FAF4DF;
+  --color-gold-200: #F3E6BA;
+  --color-gold-300: #EAD38F;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #C29D2A;
+  --color-gold-600: #9E7D1E;
+  --color-gold-700: #7E6116;
+  --color-gold-800: #5E460E;
+  --color-gold-900: #3F2E07;
+
+  --font-display: "Noto Serif Devanagari", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased text-gray-900;
+    background-color: #f9fafb;
+    background-image: url('/spiritual_bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.spiritual-gradient-bg {
+  background: linear-gradient(135deg, var(--color-maroon-900) 0%, var(--color-maroon-700) 50%, var(--color-maroon-800) 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFEAB5 0%, #D4AF37 50%, #B39227 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-image: linear-gradient(to right, #D4AF37, #FFEAB5, #D4AF37) 1;
+}
+
+.saffron-gradient-button {
+  background: linear-gradient(135deg, #FF8F33 0%, #FF6B00 100%);
+}
+
+.saffron-gradient-button:hover {
+  background: linear-gradient(135deg, #FF6B00 0%, #E05300 100%);
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-saffron-300);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-saffron-500);
+}
